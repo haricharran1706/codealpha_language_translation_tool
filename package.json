@@ -1,0 +1,16 @@
+{
+  "name": "linguabridge-translator",
+  "version": "1.0.0",
+  "description": "Full-stack language translation tool supporting Google Translate API, Microsoft Translator API, and zero-config live translation fallback with copy and text-to-speech.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
